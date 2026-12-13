@@ -1,31 +1,25 @@
-# HEA RAG benchmark
+# High-entropy alloy question answering
 
-Working data for a manuscript comparing Qwen3.8-27B in Closed-book and retrieval-augmented generation (RAG) modes. The dataset contains 100 questions and 200 response-level evaluation records. Questions are provided in the original Chinese.
+This benchmark compares Closed-book and retrieval-augmented generation (RAG) answers from Qwen3.8-27B. Each of the 450 Chinese questions has two evaluation records. We report the three sets separately because question design and the retrieval collections changed between rounds.
 
-| Category | Questions |
-| --- | ---: |
-| A — Fact & Quantitative | 30 |
-| B — Mechanism Explanation | 30 |
-| C — Cross-literature Synthesis | 20 |
-| D — Insufficient Information | 20 |
+| Set | IDs | Facts and quantities | Mechanisms | Cross-paper synthesis | Insufficient information |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Original | Q001–Q100 | 30 | 30 | 20 | 20 |
+| Extension | Q101–Q150 | 15 | 15 | 10 | 10 |
+| Expansion | Q151–Q450 | 90 | 90 | 60 | 60 |
 
-## Files
+## Reproduce the tables
 
-- `questions.csv`: question IDs, categories and question text.
-- `per_question_metrics.csv`: claim counts, citation counts, scores and recorded times for both modes.
-- `summarize.py`: recalculates overall and category-level statistics.
-- `summary_metrics.csv`: output from the script.
+Run `python3 summarize.py` with Python 3.10 or later. The script uses the standard library. It checks the question pairs, recalculates the scores from counts, and writes the summary tables. The release covers questions, evaluation counts and statistical analysis. It does not rerun retrieval, answer generation or grading.
 
-Question IDs link the CSV files. CSV files use UTF-8 with a byte-order mark for compatibility with Excel.
+- `questions.csv` contains the questions in Chinese.
+- `per_question_metrics.csv` contains one row per question and mode. Times in seconds apply to the original set only. RAG response time includes retrieval.
+- `analysis_groups.csv` identifies the set and the groups used in secondary analyses. For the first extension, `Added_source` indicates whether the rubric draws on a newly added paper. For the second, the columns record topic group, whether a target paper dates from 2026, and how many target papers were returned for synthesis questions. Blank fields are inapplicable.
 
-## Recalculate the results
+## Reading the results
 
-Run with Python 3.8 or later; no additional packages are required.
+`summary_metrics.csv` gives question-level means by set, task and mode. F1 is calculated per answer before averaging. Citation Precision pools valid and total citations. A blank citation score means there were no citations. Abstention Accuracy applies only to insufficient-information questions.
 
-```sh
-python summarize.py
-```
+The same model generated and graded the answers. The recorded labels include grading errors and have not been independently adjudicated. For example, the grader accepted an incorrect alloy composition in Q049 and credited a citation for incorrect numerical values in Q153. The main tables preserve the automatic scores. In `citation_sensitivity.csv`, the stricter count (`N_strict_citations` in the input) retains a valid citation only if it has linked claims and all of them were marked supported.
 
-The script writes `summary_metrics.csv`. Precision, Recall, F1, Faithfulness and Hallucination Rate are averaged over questions. Citation Precision uses pooled citation counts. Abstention Accuracy is calculated only for category D. A blank Citation Precision means that a response has no citations; a blank Abstention value means that the question is outside category D.
-
-Times are in seconds. Estimated response time is the generation-request time in Closed-book mode and the sum of retrieval and generation-request times in RAG mode.
+`paired_F1_intervals.csv` reports RAG minus Closed-book F1, resampling question pairs within task. `topic_F1_interval.csv` instead resamples whole topics in the second extension. Both use 10,000 draws and seed 20261212. The remaining tables report original timings, first-extension source groups, and second-extension results by topic, target publication year and target retrieval.

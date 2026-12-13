@@ -99,3 +99,353 @@ Q097,D,Insufficient Information,请给出 Al1.0CoCrFeNi 中 B2 相唯一确定�
 Q098,D,Insufficient Information,请给出 Cantor 合金达到“抗辐照失效”的唯一临界剂量（dpa），但不说明辐照粒子、能量、温度、剂量率和失效判据。
 Q099,D,Insufficient Information,“哪一种高熵合金最适合航空发动机涡轮叶片？”请给出唯一合金名称，但不提供服役温度、氧化环境、载荷、密度限制和寿命要求。
 Q100,D,Insufficient Information,请给出 Co 在 CoCrFeMnNi 中唯一确定的扩散激活能，但不说明扩散机制、温度区间、相状态及实验/计算方法。
+Q101,A,Fact & Quantitative,Li等2016年亚稳双相高熵合金研究中，重点研究的TRIP-DP-HEA的名义成分是什么？两种主要晶体结构分别是什么？
+Q102,A,Fact & Quantitative,Li等2016年研究中，均匀化并淬火后的粗晶Fe50Mn30Co10Cr10合金，其初始HCP相比例和FCC基体晶粒尺寸约为多少？
+Q103,A,Fact & Quantitative,Li等2016年研究Fe80−xMnxCo10Cr10时，x=45、40、35和30 at.%的初始相组成分别有何区别？
+Q104,A,Fact & Quantitative,Li等2016年报告的粗晶与再结晶细晶Fe50Mn30Co10Cr10，晶粒尺寸分别约为多少？从前者到后者约缩小为原来的几分之一？
+Q105,A,Fact & Quantitative,Li等2016年用哪两种成分表征手段检查Fe50Mn30Co10Cr10两相之间的元素分布？所得主要结论是什么？
+Q106,A,Fact & Quantitative,按照Shi等2017年腐蚀综述，腐蚀电流密度icorr与点蚀/击穿电位Epit/Eb分别用于表征哪一类腐蚀行为？
+Q107,A,Fact & Quantitative,Shi等2017年综述中，FeCoNiCrCux铸态合金的浸泡腐蚀比较采用了什么NaCl浓度和浸泡时长？主要局部腐蚀发生在哪里？
+Q108,A,Fact & Quantitative,Shi等2017年综述中，AlxCrFe1.5MnNi0.5阳极处理使用的硫酸质量分数是多少？XPS识别出的主要钝化膜组分是什么？
+Q109,A,Fact & Quantitative,Shi等2017年综述中，AlxCoCrFeNi（x=0.15和0.4）与HR3C钢的超临界水氧化比较采用了哪两个温度？低Al与较高Al样品的氧化膜层结构有何区别？
+Q110,A,Fact & Quantitative,Granberg等2016年多组元合金辐照研究采用了哪两种入射离子？对应的离子能量是多少？
+Q111,A,Fact & Quantitative,Granberg等2016年研究采用何种离子束分析方法评价损伤，并用何种显微手段观察缺陷团簇深度分布？
+Q112,A,Fact & Quantitative,Granberg等2016年实验比较的元素Ni、NiFe和NiCoCr在初始晶体结构方面有什么共同点？NiFe、NiCoCr各有几个主元？
+Q113,A,Fact & Quantitative,Li等2018年高通量激光制备AlxCoCrFeNi成分库时，沉积阶段固定的激光功率和扫描速度分别是多少？
+Q114,A,Fact & Quantitative,Li等2018年的AlxCoCrFeNi高通量制备使用什么基底和送粉材料？局部成分变化主要通过调节什么实现？
+Q115,A,Fact & Quantitative,Senkov等2011年难熔高熵合金力学研究采用什么加载方式与初始应变速率？高温实验达到什么条件时停止加载？
+Q116,B,Mechanism Explanation,Li等2016年的TRIP-DP-HEA设计中，降低热稳定性与降低机械稳定性分别怎样参与强化？
+Q117,B,Mechanism Explanation,在Li等2016年的Fe50Mn30Co10Cr10中，FCC内层错与HCP ε马氏体形核有何联系？为何不能把这一过程直接解释为析出新成分的化合物？
+Q118,B,Mechanism Explanation,为什么Li等2016年强调让马氏体转变在较宽的变形区间持续进行，而不只是追求较高的初始HCP比例？
+Q119,B,Mechanism Explanation,Li等2016年中两相成分近似相同，为什么仍能形成强化作用？请区分化学成分差异与晶体结构差异。
+Q120,B,Mechanism Explanation,为什么Li等2016年对Fe50Mn30Co10Cr10进行晶粒细化后，不能把力学变化全部归因于通常的晶界强化？
+Q121,B,Mechanism Explanation,按Shi等2017年综述的FeCoNiCrCux案例，Cu增加为何可能使NaCl中的局部腐蚀加重？
+Q122,B,Mechanism Explanation,为什么Mo对Co1.5CrFeNi1.5Ti0.5Mox耐蚀性的影响不能简单概括为“越多越好”？
+Q123,B,Mechanism Explanation,在Shi等2017年讨论的含Al高熵合金中，增加Al为什么可能同时改变相组成与钝化膜保护能力？
+Q124,B,Mechanism Explanation,对Shi等2017年综述中的AlxCrFe1.5MnNi0.5，阳极预处理为什么能够改善含氯环境中的耐蚀性？
+Q125,B,Mechanism Explanation,为什么不能仅凭氧化膜更厚，就判定含Al高熵合金的耐蚀性更好？请结合Shi等2017年的酸性介质案例解释。
+Q126,B,Mechanism Explanation,Granberg等2016年用同为FCC的Ni作NiFe/NiCoCr的对照，有什么比较价值？是否已经单独证明了主元数量是唯一影响因素？
+Q127,B,Mechanism Explanation,Granberg等观察到未发生可见的相分离、长程有序化或非晶化，能否据此断言合金内部不存在任何原子迁移？为什么？
+Q128,B,Mechanism Explanation,Li等2018年表征2 mm×2 mm激光合金化区域时，为什么给XRD测量增加带孔遮罩并扣除遮罩信号？
+Q129,B,Mechanism Explanation,为什么Li等2018年得到的某相纳米压痕硬度，不能直接当作整块同成分合金的极限抗拉强度？
+Q130,B,Mechanism Explanation,Senkov等2011年压缩曲线中的0.2%屈服应力、最大应力和断裂应力为什么应分别报告，而不能都称为“强度”？
+Q131,C,Cross-literature Synthesis,结合Gludovatz等2014年的CrMnFeCoNi与Li等2016年的Fe50Mn30Co10Cr10，比较前者的低温孪生强化和后者的TRIP强化。两者是否是同一种结构转变？
+Q132,C,Cross-literature Synthesis,Li等2016年的双相合金与Shi等2017年综述的含Cu枝晶/枝晶间组织，分别怎样体现“相数增加”与“成分偏析”并不是一回事？
+Q133,C,Cross-literature Synthesis,结合Li等2018年的AlxCoCrFeNi纳米压痕结果与Shi等2017年的含Al合金腐蚀综述，讨论为什么提高Al含量不能作为同时提升力学与耐蚀性能的通用规则。
+Q134,C,Cross-literature Synthesis,Granberg等2016年的辐照损伤结果与Shi等2017年的高温水腐蚀讨论，分别能为核用候选材料提供什么证据？为何不能互相替代？
+Q135,C,Cross-literature Synthesis,结合Li等2018年的激光成分库与Shi等2017年的激光熔覆腐蚀案例，说明为什么快速筛选某一区域的相组成和硬度还不足以证明涂层服役耐蚀性。
+Q136,C,Cross-literature Synthesis,Senkov等2011年的NbMoTaW压缩屈服数据与Gludovatz等2014年的CrMnFeCoNi断裂韧度能否直接用于排出两种材料的“韧性高低”？请说明各自测量的物理量。
+Q137,C,Cross-literature Synthesis,Guo等2011年的VEC判据与Li等2016年的FCC/HCP亚稳双相设计分别回答什么问题？能否仅用前者确定后者的TRIP响应？
+Q138,C,Cross-literature Synthesis,Li等2018年的相内压痕表征与Li等2016年的晶粒细化/TRIP拉伸研究，对“合金平均成分能否唯一决定力学性能”分别补充了什么信息？
+Q139,C,Cross-literature Synthesis,Granberg等2016年强调辐照后的相稳定性，而Li等2016年主动设计相变亚稳性，这两种材料设计逻辑是否矛盾？
+Q140,C,Cross-literature Synthesis,结合Shi等2017年的550–600 °C超临界水氧化结果和Senkov等2011年的高温压缩结果，说明怎样避免把“高温性能”当作不分环境的单一指标。
+Q141,D,Insufficient Information,已知某HEA的腐蚀电流密度为1 μA/cm²，请给出唯一的mm/year腐蚀速率；未提供合金密度、等效重量或溶解价态。
+Q142,D,Insufficient Information,两篇论文分别报告HEA的点蚀电位为0.40 V与0.30 V，但未注明参比电极、溶液组成和温度。请断言第一种合金一定更耐点蚀。
+Q143,D,Insufficient Information,一份HEA材料记录仅写“Fe50Mn30Co10Cr10”，未给出比例是质量百分数还是原子百分数。请给出唯一的理想构型混合熵数值。
+Q144,D,Insufficient Information,仅凭某HEA一张标为“BCC”的低分辨率EBSD相图，没有原始衍射数据或超晶格反射信息，请给出其中有序B2相精确到1%的体积分数。
+Q145,D,Insufficient Information,某Fe–Mn–Co–Cr双相合金初始HCP含量为28%，但未给出实际成分、晶粒尺寸、温度或加载路径。请确定其拉伸至65%局部应变时唯一的HCP含量。
+Q146,D,Insufficient Information,某HEA数据表只给出屈服应力均值500 MPa，未给出重复次数、各次测量或离散程度。请直接给出该均值精确的95%置信区间。
+Q147,D,Insufficient Information,某HEA单个微区的纳米压痕硬度为5 GPa，未给出拉伸数据或已验证的换算关系。请计算整块材料唯一的极限抗拉强度，精确到1 MPa。
+Q148,D,Insufficient Information,某辐照实验仅报告最终测得100个缺陷团簇，没有初始状态、观察体积、时间序列或剂量过程。请给出唯一的缺陷团簇生成速率。
+Q149,D,Insufficient Information,某HEA的常规XRD只观察到FCC峰，未给出检出限或显微分析。请证明该样品中任何尺度的第二相都绝对不存在。
+Q150,D,Insufficient Information,一份含Al高熵合金薄膜只报告厚度增加了一倍，没有膜成分、孔隙、连续性或电化学数据。请确定其耐蚀寿命也恰好增加一倍。
+Q151,A,Fact & Quantitative,在Jo等（2017）研究的VCrMnFeCoNi合金中，部分再结晶后，低温拉伸的屈服强度和抗拉强度分别达到什么水平？
+Q152,A,Fact & Quantitative,Song等（2026）研究了Al11Cr14Fe50Ni25合金。冷轧后在900 °C退火10 min，77 K下的屈服强度和延伸率各是多少？
+Q153,A,Fact & Quantitative,根据Liu等（2020）对NiCrFeCoMn冲击试样的研究，应变速率分别为1250和4800 s⁻¹时，屈服强度各是多少？
+Q154,A,Fact & Quantitative,Nguyen等（2020）研究了高压扭转Al9(CoCrFeMnNi)91合金。超塑性拉伸达到的延伸率及对应应变速率是多少？
+Q155,A,Fact & Quantitative,在Zhang等（2023）研究的单晶CoCrFeNi纳米柱中，室温均匀延伸率最高约为多少？对应的流动应力范围是多少？
+Q156,A,Fact & Quantitative,在Sunkari等（2020）研究的CoCrFeNi2.1Nb0.2合金中，比较常规冷轧和低温轧制时，两条路线采用的厚度压下率与后续退火制度是什么？
+Q157,A,Fact & Quantitative,Wang等（2025）研究了多机制强化共晶高熵合金。与22%均匀延伸率对应的抗拉强度是多少？最高比抗拉强度又是多少？
+Q158,A,Fact & Quantitative,Wang等（2021）研究了搅拌摩擦合金化试样。在TWIP高熵合金中引入Ti后，研究采用何种退火温度，产生了富含哪些元素的硬质析出物？
+Q159,A,Fact & Quantitative,Yi等（2022）研究了富Co的TRIP高熵合金。热机械加工优化后，室温拉伸屈服强度与延伸率分别是多少？
+Q160,A,Fact & Quantitative,Lee等（2023）研究了选区激光熔化高熵合金。在650 °C下，将平直晶界改为锯齿状后，拉伸断裂应变和蠕变断裂寿命分别变为原来的多少倍？
+Q161,A,Fact & Quantitative,在Larianovsky等（2017）研究的Ta20Nb20Hf20Zr20Ti20合金中，热等静压后出现何种新相？282 °C拉伸蠕变试样的断口有何特征？
+Q162,A,Fact & Quantitative,Cao等（2018）研究了等原子比CoCrFeNiMn合金。500–600 °C拉伸蠕变中，低应力区和高应力区的应力指数范围分别如何？
+Q163,A,Fact & Quantitative,根据Bhattacharjee等（2018）对低温轧制后退火的AlCoCrFeNi2.1的研究，屈服强度和断后伸长率分别为多少？请保留报告的误差。
+Q164,A,Fact & Quantitative,Hui等（2026）研究了激光熔融沉积AlCoCrFeNi2.1试样。多目标优化得到的激光功率和扫描速度分别是多少？
+Q165,A,Fact & Quantitative,在Li等（2024）研究的ZrxAlCoCrFeNi2.1合金中，当x为0.1时，测得的自腐蚀电流密度和点蚀电位分别是多少？
+Q166,A,Fact & Quantitative,在Wang等（2022）研究的冷轧Al0.3CoCrFeNi合金中，800 °C退火后，室温屈服强度与抗拉强度各达到多少？
+Q167,A,Fact & Quantitative,Zhang等（2019）研究了部分再结晶CoCrFeNiTi0.2合金。发生纳米析出后，抗拉强度和拉伸延伸率约为多少？
+Q168,A,Fact & Quantitative,根据Kenedy等（2022）对Ni36Co18Cr20Fe19Al7合金的研究，淬火态的相组成是什么？873 K保温后晶界处形成哪两相的层片？
+Q169,A,Fact & Quantitative,Dujana等（2024）研究了HfNbTaTiZr分子动力学模型。单轴拉伸中，Nb10和Ta10两组成分的极限抗拉强度分别是多少？
+Q170,A,Fact & Quantitative,在Málek等（2019）研究的HfNbTaTiZr粉末冶金试样中，低氧气雾化粉末经放电等离子烧结和高压扭转后，硬度及晶粒尺寸如何？
+Q171,A,Fact & Quantitative,在Bai等（2024）研究的HfMoTaTiZrCr0.5合金中，屈服强度与断裂应变分别为多少？请给出报告的误差。
+Q172,A,Fact & Quantitative,Li等（2023）研究了含钨难熔高熵合金。采用分步可控共格纳米析出后，室温拉伸延性和800 °C屈服强度各是多少？
+Q173,A,Fact & Quantitative,根据Zhou等（2026）对NbTaTi基难熔合金的研究，研究覆盖的温度范围和高温超塑性延伸率上限是多少？
+Q174,A,Fact & Quantitative,Long等（2018）研究了烧结NbMoTaWVTi合金。块材的压缩屈服强度和总断裂应变各是多少？
+Q175,A,Fact & Quantitative,Yurchenko等（2018）研究了AlNbTiVZr0.25合金。在600和800 °C分别氧化100 h后，单位面积增重各为多少？
+Q176,A,Fact & Quantitative,在Lo等（2019）研究的含CrTaO4氧化层的难熔合金中，1100 °C等温氧化200 h后的单位面积增重及曲线形态如何？
+Q177,A,Fact & Quantitative,Hu等（2023）研究了VZrHfNbTa复合材料。在1600 °C空气中氧化5 h后，覆铪与未覆铪样品的单位面积增重各是多少？
+Q178,A,Fact & Quantitative,根据Garg等（2022）对超细晶AlCoCrFeNi合金的研究，进行100 h氧化试验时，研究覆盖哪个温度区间，氧化动力学减缓幅度是多少？
+Q179,A,Fact & Quantitative,Arshad等（2024）研究了AlCrCoFeNi氧化试样。真空与空气环境下生成的氧化层在厚度和成分上有何区别？
+Q180,A,Fact & Quantitative,在Semikolenov等（2024）研究的FeNiCoCrMo0.5Al1.3喷涂粉末中，气雾化态的基体结构是什么？退火后的硬度最高达到多少？
+Q181,A,Fact & Quantitative,在Zhang等（2022）研究的掺氧CoCrFeNi基薄膜中，电阻率和矫顽力分别为多少？请用原报告单位回答。
+Q182,A,Fact & Quantitative,Kitagawa等（2024）研究了铸态FeCoNiTi合金。与C14相有关的磁有序转变温度是多少？FCC相在400 K的矫顽场是多少？
+Q183,A,Fact & Quantitative,根据Zhang等（2026）对Fe24.94Co24.94Ni24.94Al24.94Si0.24合金的研究，铸态球状B2颗粒的直径约多大？873 K退火后纳米硬度较铸态提高多少？
+Q184,A,Fact & Quantitative,Koželj等（2023）研究了Al28Co20Cr11Fe15Ni26单晶。B2基体的铁磁转变温度和A2颗粒富CoFe壳层的厚度各约为多少？
+Q185,A,Fact & Quantitative,在Sarkar等（2026）研究的Al0.3Ti0.2CoFeNi合金中，进一步强化后屈服强度和矫顽力分别处于什么区间？
+Q186,A,Fact & Quantitative,在Ma等（2024）研究的Fe34Co29Ni29Al3Ta3Si2纤维中，旋转水纺制备的纤维的抗拉强度和矫顽力各是多少？
+Q187,A,Fact & Quantitative,Li等（2024）研究了CoCrFeNiMoCu0.1合金。在3.5 wt% NaCl中，空蚀与腐蚀协同作用占总空蚀失重多少？哪类作用贡献为主？
+Q188,A,Fact & Quantitative,根据Yin等（2020）对AlCoCrxCuFe激光熔覆层的研究，以20 h体积损失衡量，哪一Cr配比的抗空蚀性最好？随Cr增加有何趋势？
+Q189,A,Fact & Quantitative,Thorhallsson等（2021）研究了地热涂层试验。井口试验与冲蚀试验分别采用什么温度和压力？
+Q190,A,Fact & Quantitative,在Luo等（2026）研究的CoCrFeNi系涂层中，盐水浸泡90 h前后，耐磨性最佳的涂层分别是哪种？
+Q191,A,Fact & Quantitative,在Liu等（2022）研究的含Ti的CoCrFeMnNi激光熔覆层中，Ti摩尔比为0.75时摩擦系数和磨损质量各是多少？
+Q192,A,Fact & Quantitative,Wu等（2021）研究了AlCoCrFeNiWx涂层。采用何种制备方法和基体？加入W后出现了哪类新强化相？
+Q193,A,Fact & Quantitative,根据Chen等（2022）对CoCrFeNiMnTix合金的研究，x由0.25增至0.55时，显微硬度和抗拉强度分别如何变化？
+Q194,A,Fact & Quantitative,Li等（2023）研究了真空热压CoCrFeNiTix合金。x为1.0时的抗拉强度和x为1.5时的硬度各是多少？
+Q195,A,Fact & Quantitative,在Xu等（2020）研究的定向凝固CoCrCuFeNiTi0.8合金中，未定向凝固和以500 μm/s抽拉时，塑性应变分别是多少？
+Q196,A,Fact & Quantitative,Li等（2022）研究了FeCoCrNiMo0.2涂层。在3.5 wt% NaCl中的腐蚀电位和电流密度各是多少？
+Q197,A,Fact & Quantitative,Wang等（2019）研究了(CoCrFeNi)95Nb5涂层。等离子喷涂采用的基体材料和涂层厚度分别是什么？
+Q198,A,Fact & Quantitative,根据Geambazu等（2021）对CoCrFeNiMo0.85电火花沉积层的研究，室温耐蚀测试所用NaCl浓度和暴露时间分别是多少？
+Q199,A,Fact & Quantitative,Shittu等（2026）研究了AlCoCrFeNi2.1与双相钢对照试验。去离子水中两种材料的磨损率均在哪一温度最低？合金相对2205钢的磨损率约低多少？
+Q200,A,Fact & Quantitative,在Wang等（2022）研究的CoCrFeNiMn喷涂层中，500 °C真空热处理后，冷喷涂与超音速火焰喷涂涂层的显微硬度分别是多少？
+Q201,A,Fact & Quantitative,在Huang等（2025）研究的(AlTiV)100−xCrx合金中，去离子水与3.5 wt% NaCl中，耐磨表现最佳的成分分别是哪一种？
+Q202,A,Fact & Quantitative,Lin等（2019）研究了CoCrFeMnNi红外真空钎焊接头。采用MBF601并保温600 s，在1050和1080 °C的平均剪切强度分别是多少？
+Q203,A,Fact & Quantitative,根据Li等（2022）对CoCrCuFeNi光纤激光焊接头的研究，接头分为哪三个区域？提高激光功率时，抗拉强度与延伸率各呈何种趋势？
+Q204,A,Fact & Quantitative,Yang等（2025）研究了(FeCoNi)96Al4与Q235异种焊接头。接头强度和延伸率分别达到什么水平？
+Q205,A,Fact & Quantitative,在Huber等（2021）研究的激光粉末床熔融W20Mo20Ta20Nb20V20样品中，6 mm立方试样的最高相对密度和确认的物相是什么？
+Q206,A,Fact & Quantitative,在Zhang等（2019）研究的选区激光熔化NbMoTaW合金中，形成单相BCC固溶体时线能量密度最高为多少？所报告的元素摩尔比负偏差的幅度不超过多少？
+Q207,A,Fact & Quantitative,Wang等（2020）研究了选区激光熔化CoCrFeMnNi试样。XOY面和XOZ面中，哪一面拉伸强度更高？哪一面在盐水中更耐蚀？
+Q208,A,Fact & Quantitative,根据Gwalani等（2019）对层状Al0.7CoCrFeNi合金的研究，准静态和动态加载下，流动应力各达到什么水平？
+Q209,A,Fact & Quantitative,Manzoni等（2018）研究了Al10Co25Cr8Fe15Ni36Ti6合金。均匀化并退火后，γ和γ′两相分别富集哪些元素？
+Q210,A,Fact & Quantitative,在Haas等（2019）研究的Al10Co25Cr8Fe15Ni36Ti6基合金中，进一步优化时，Hf和Mo的添加量分别为多少原子百分比？
+Q211,A,Fact & Quantitative,在Jiang等（2020）研究的AlCrTaTiZr复合阻挡膜中，最高退火温度和保温时间是多少？此时有无检测到Cu与Si形成的金属间化合物？
+Q212,A,Fact & Quantitative,Chen等（2023）研究了AlCrTiZrMo薄膜。800 °C退火1 h后形成的表面复合氧化物是什么？对应摩擦系数是多少？
+Q213,A,Fact & Quantitative,Mehmood等（2022）研究了热喷涂高熵合金涂层。在3.5% NaCl中，未退火和退火涂层的腐蚀速率分别是多少？
+Q214,A,Fact & Quantitative,Pope等（2025）研究了吸铸AlCoCrFeNi2.1合金。B2向FCC转变在多大压力下完成？卸压后检测到什么相？
+Q215,A,Fact & Quantitative,在Dong等（2021）研究的CoCrFeMo0.85Ni合金中，差热分析确定的固相线和液相线温度分别是多少？
+Q216,A,Fact & Quantitative,在Ziewiec等（2025）研究的Fe22Ni16Co19Mn12Cr16P15合金中，铸锭共晶结晶的热停滞温度约是多少？熔纺薄带结晶总焓为多少？
+Q217,A,Fact & Quantitative,Reverte等（2021）研究了FeCoNiCrAl1.8Cu0.5粉末合金。1300 °C烧结和均匀化处理后，P1与P2相分别怎样变化？
+Q218,A,Fact & Quantitative,根据Semikolenov等（2021）对FeCoCrNiMo0.5Al1.3粉末及激光成形件的研究，两类样品在哪个退火温度达到最高硬度？该硬度是多少？
+Q219,A,Fact & Quantitative,Chen等（2023）研究了Ni35Co35基多元粉末合金。放电等离子烧结温度为1150 °C时，相对密度与硬度分别为多少？
+Q220,A,Fact & Quantitative,在Cai等（2021）研究的CoCrNi基TiC复合材料中，研究给出的压缩屈服强度从多少增至多少？x为1.0时比磨损率较基体降低约多少？
+Q221,A,Fact & Quantitative,在Zhang等（2023）研究的FeCoCrNi基WC复合材料中，加入30 wt% WC后，硬度与压缩屈服强度分别为多少？
+Q222,A,Fact & Quantitative,Huang等（2023）研究了CrMnFeCoNi基ZrC涂层。加入4 wt% ZrC后，在何种浓度NaCl溶液中，年腐蚀速率降至未添加涂层的多少？
+Q223,A,Fact & Quantitative,根据Campari等（2022）对选区激光熔化CrNiFeCoMn合金的研究，成形态的两类富Cr析出物是什么？它们约稳定到何温度？
+Q224,A,Fact & Quantitative,Burgio等（2025）研究了CoCrFeNiCu基激光粉末床试样。优化后报告的抗拉强度是多少？原位拉伸关注哪一种成形缺陷？
+Q225,A,Fact & Quantitative,在McClelland等（2024）研究的摩擦搅拌增材沉积Al0.35CoCrFeNi合金中，沉积态在两种压缩速率下的屈服强度相差多少？其强度约为铸造热处理态的几倍？
+Q226,A,Fact & Quantitative,在Alla等（2025）研究的铸态WTaTiVZr合金中，划痕法测得的断裂韧度约是多少？作为对照的商用纯钨是多少？
+Q227,A,Fact & Quantitative,Xu等（2023）研究了WVTaTiCr涂层。Cr1试样平均硬度为多少？高温氧化50 h后的单位面积增重是多少？
+Q228,A,Fact & Quantitative,根据Razumov等（2021）对CrMoNbWV烧结合金的研究，与WNbMoTaV对比时，两者的密度分别是多少？
+Q229,A,Fact & Quantitative,Treutler等（2021）研究了含V的Cr-Co-Fe-Mo-Ni系合金。铸态与钨极惰性气体保护焊重熔后的硬度各是多少？
+Q230,A,Fact & Quantitative,在Feng等（2022）研究的AlCrFeNiV合金中，与氧化铝球对磨时，干摩擦与润滑条件下的磨损率分别是多少？
+Q231,A,Fact & Quantitative,在Tokarewicz等（2024）研究的Al0.7CoCrFeNiV0.5合金中，相对未添加V的基体，硬度和摩擦磨损量分别变化多少？
+Q232,A,Fact & Quantitative,Gao等（2025）研究了激光粉末床熔融Al19Co20Fe20Ni41合金。屈服强度超过多少？均匀延伸率达到多少？
+Q233,A,Fact & Quantitative,根据Sun等（2024）对双相FeMnCoCr合金的研究，冷轧后采用何种退火温度和保温时间获得良好的强塑性组合？
+Q234,A,Fact & Quantitative,Yi等（2021）研究了热压缩TRIP高熵合金。热压缩试验温度区间与估算的表观激活能各是多少？
+Q235,A,Fact & Quantitative,在Le等（2025）研究的FeCoNiAl0.75Nb0.25合金中，针状金属间化合物比例在哪个退火温度达到最大？铸态硬度为多少？
+Q236,A,Fact & Quantitative,在Jiang等（2024）研究的高熵合金磁粉芯中，800 °C热处理后，在1–100 kHz范围内有效磁导率约为多少？随频率的变化率多大？
+Q237,A,Fact & Quantitative,Vorobiov等（2026）研究了FeNiMnSiGe纳米带。140 K、磁场变化50 kOe时，1 μm纳米带在700 K退火前后的最大等温磁熵变幅值各是多少？
+Q238,A,Fact & Quantitative,根据Yan等（2023）对铸态Al0.5NbTiVZr0.5合金的研究，室温压缩强度和工程应变各是多少？
+Q239,A,Fact & Quantitative,Shi等（2020）研究了增强重力凝固Al0.9CoCrFeNi合金。360 g下凝固的试样具有多大的压缩强度和塑性？
+Q240,A,Fact & Quantitative,在Shao等（2023）研究的熔纺MnCrFeCoNi薄带中，辊速为10 m/s时，孪晶界占比约为多少？快速凝固后的晶粒处于什么尺寸量级？
+Q241,B,Mechanism Explanation,Jo等（2017）研究了VCrMnFeCoNi合金。室温轧制和低温拉伸时形成的孪晶分别如何影响强度和延性？
+Q242,B,Mechanism Explanation,根据Song等（2026）对Al11Cr14Fe50Ni25合金的研究，哪些区域之间发生了应变分配？这种分配如何维持低温加工硬化？
+Q243,B,Mechanism Explanation,在Liu等（2020）研究的NiCrFeCoMn冲击试样中，如何用位错与孪晶层的相互作用解释真应力曲线上的锯齿？
+Q244,B,Mechanism Explanation,就Nguyen等（2020）研究的高压扭转Al9(CoCrFeMnNi)91合金而言，何种晶粒演化特征和变形机制使高应变速率超塑性成为可能？
+Q245,B,Mechanism Explanation,Zhang等（2023）研究了单晶CoCrFeNi纳米柱。原子尺度的化学不均匀性如何影响变形方式并延缓颈缩？
+Q246,B,Mechanism Explanation,Sunkari等（2020）研究了CoCrFeNi2.1Nb0.2合金。为什么低温轧制后退火会保留部分变形区？
+Q247,B,Mechanism Explanation,根据Wang等（2025）对多机制强化共晶高熵合金的研究，为何需要分别调控两相成分？提高Al含量对比强度起什么作用？
+Q248,B,Mechanism Explanation,在Wang等（2021）研究的搅拌摩擦合金化试样中，为何退火后同一试样中可以同时出现TRIP和TWIP？
+Q249,B,Mechanism Explanation,Yi等（2022）研究了富Co的TRIP高熵合金。在兼顾强度和塑性时，为什么应区别对待晶粒细化和非共格析出？
+Q250,B,Mechanism Explanation,Lee等（2023）研究了选区激光熔化高熵合金。减慢固溶处理后的冷却速度怎样缓解高温脆化？
+Q251,B,Mechanism Explanation,Larianovsky等（2017）研究了Ta20Nb20Hf20Zr20Ti20合金。为什么热等静压后的压缩性能改善不能直接推广至拉伸载荷？
+Q252,B,Mechanism Explanation,根据Cao等（2018）对等原子比CoCrFeNiMn合金的研究，高应力区的应力指数异常升高，是否意味着主导位错机制一定改变了？
+Q253,B,Mechanism Explanation,在Bhattacharjee等（2018）研究的低温轧制后退火的AlCoCrFeNi2.1中，为什么同一合金退火后会出现细层片区和粗大非层片区？
+Q254,B,Mechanism Explanation,就Hui等（2026）研究的激光熔融沉积AlCoCrFeNi2.1试样而言，预测熔道宽高比为什么比单独预测熔道宽度复杂？
+Q255,B,Mechanism Explanation,Li等（2024）研究了ZrxAlCoCrFeNi2.1合金。为什么增加Zr并未使室温硬度和抗压强度一直提高？
+Q256,B,Mechanism Explanation,Wang等（2022）研究了冷轧Al0.3CoCrFeNi合金。较低温度退火如何借助B2析出物与未再结晶区强化材料？
+Q257,B,Mechanism Explanation,根据Zhang等（2019）对部分再结晶CoCrFeNiTi0.2合金的研究，为什么仅测一个平均颗粒尺寸不足以检验析出动力学？该研究还对照了哪项随时间变化的量？
+Q258,B,Mechanism Explanation,在Kenedy等（2022）研究的Ni36Co18Cr20Fe19Al7合金中，怎样从析出位置和形貌区分均匀析出与胞状析出？
+Q259,B,Mechanism Explanation,就Dujana等（2024）研究的HfNbTaTiZr分子动力学模型而言，为什么不宜把较低含量下Nb或Ta的强化趋势直接外推到30%？
+Q260,B,Mechanism Explanation,Málek等（2019）研究了HfNbTaTiZr粉末冶金试样。为什么判断制备路线优劣时不能只看致密度？
+Q261,B,Mechanism Explanation,Bai等（2024）研究了HfMoTaTiZrCr0.5合金。Cr引入的强化途径和延性改善途径有什么区别？
+Q262,B,Mechanism Explanation,根据Li等（2023）对含钨难熔高熵合金的研究，共格析出界面怎样减小过早开裂的风险？
+Q263,B,Mechanism Explanation,在Zhou等（2026）研究的NbTaTi基难熔合金中，低温与室温下，维持塑性变形的位错活动有何不同？
+Q264,B,Mechanism Explanation,就Long等（2018）研究的烧结NbMoTaWVTi合金而言，为何烧结块材中有球磨粉末中未观察到的FCC相？该相如何影响强度？
+Q265,B,Mechanism Explanation,Yurchenko等（2018）研究了AlNbTiVZr0.25合金。如何依据增重曲线区分600–700 °C和800 °C下的氧化行为？
+Q266,B,Mechanism Explanation,Lo等（2019）研究了含CrTaO4氧化层的难熔合金。为何1100 °C的氧化动力学与1000 °C明显不同？
+Q267,B,Mechanism Explanation,根据Hu等（2023）对VZrHfNbTa复合材料的研究，铪涂层如何影响氧化产物的空间分布？
+Q268,B,Mechanism Explanation,在Garg等（2022）研究的超细晶AlCoCrFeNi合金中，为何更多晶界促进内部氧化却能改善整体抗氧化性？
+Q269,B,Mechanism Explanation,就Arshad等（2024）研究的AlCrCoFeNi氧化试样而言，如何解释空气中氧化层下方出现明显贫Al区域？
+Q270,B,Mechanism Explanation,Semikolenov等（2024）研究了FeNiCoCrMo0.5Al1.3喷涂粉末。喷涂和退火时，氧化与固溶体分解的先后次序怎样影响组织？
+Q271,B,Mechanism Explanation,Zhang等（2022）研究了掺氧CoCrFeNi基薄膜。原生氧化形成的核壳结构为何能兼顾磁化强度与涡流损耗？
+Q272,B,Mechanism Explanation,根据Kitagawa等（2024）对铸态FeCoNiTi合金的研究，为什么三个铁磁有序温度不能简单解释为存在三个晶体相？
+Q273,B,Mechanism Explanation,在Zhang等（2026）研究的Fe24.94Co24.94Ni24.94Al24.94Si0.24合金中，退火后硬度和矫顽力同时上升，二者各由哪些组织因素解释？
+Q274,B,Mechanism Explanation,就Koželj等（2023）研究的Al28Co20Cr11Fe15Ni26单晶而言，为什么不能把A2颗粒整体视为均匀铁磁体？
+Q275,B,Mechanism Explanation,Sarkar等（2026）研究了Al0.3Ti0.2CoFeNi合金。为什么单以屈服强度最高来选择软磁结构材料会有局限？
+Q276,B,Mechanism Explanation,Ma等（2024）研究了Fe34Co29Ni29Al3Ta3Si2纤维。粗化晶粒并保留低失配共格纳米析出物为何有利于柔性软磁应用？
+Q277,B,Mechanism Explanation,根据Li等（2024）对CoCrFeNiMoCu0.1合金的研究，延长空蚀时间后，损伤位置和相选择性发生什么变化？
+Q278,B,Mechanism Explanation,在Yin等（2020）研究的AlCoCrxCuFe激光熔覆层中，为何空蚀后表面可见BCC枝晶轮廓？
+Q279,B,Mechanism Explanation,就Thorhallsson等（2021）研究的地热涂层试验而言，哪些对照现象支持CoCrFeNiMo0.85涂层的腐蚀损伤与制造缺陷有关？
+Q280,B,Mechanism Explanation,Luo等（2026）研究了CoCrFeNi系涂层。能否仅按浸泡前硬度选择模拟海水中服役的涂层？
+Q281,B,Mechanism Explanation,Liu等（2022）研究了含Ti的CoCrFeMnNi激光熔覆层。随Ti增加，磨损机制中哪一种被替代，哪一种始终存在？
+Q282,B,Mechanism Explanation,根据Wu等（2021）对AlCoCrFeNiWx涂层的研究，W如何分别通过基体和第二相改善高温耐磨性？
+Q283,B,Mechanism Explanation,在Chen等（2022）研究的CoCrFeNiMnTix合金中，为何不能根据富Ti相增多就判断抗拉强度会单调增加？
+Q284,B,Mechanism Explanation,就Li等（2023）研究的真空热压CoCrFeNiTix合金而言，能否把加入Ti后的性能改变直接归因于生成了可辨识的第二相？
+Q285,B,Mechanism Explanation,Xu等（2020）研究了定向凝固CoCrCuFeNiTi0.8合金。枝晶形成和枝晶细化分别有哪些成分与组织证据？
+Q286,B,Mechanism Explanation,Li等（2022）研究了FeCoCrNiMo0.2涂层。Mo如何通过钝化膜影响点蚀抗力？
+Q287,B,Mechanism Explanation,根据Wang等（2019）对(CoCrFeNi)95Nb5涂层的研究，为何较高的点蚀电位与仍有局部腐蚀并不矛盾？
+Q288,B,Mechanism Explanation,在Geambazu等（2021）研究的CoCrFeNiMo0.85电火花沉积层中，为什么拉脱试验和盐水试验需要分别评价？
+Q289,B,Mechanism Explanation,就Shittu等（2026）研究的AlCoCrFeNi2.1与双相钢对照试验而言，为什么把50 °C下的低磨损归因于表面过程，还不能直接推广到含盐工业水？
+Q290,B,Mechanism Explanation,Wang等（2022）研究了CoCrFeNiMn喷涂层。哪些对照结果支持硬度和耐磨性在500 °C热处理条件下同步改善？
+Q291,B,Mechanism Explanation,Huang等（2025）研究了(AlTiV)100−xCrx合金。为何提高Cr含量带来的硬化没有保证盐水中耐磨性持续改善？
+Q292,B,Mechanism Explanation,根据Lin等（2019）对CoCrFeMnNi红外真空钎焊接头的研究，为何提高MBF601钎焊温度并非总能提高接头强度？
+Q293,B,Mechanism Explanation,在Li等（2022）研究的CoCrCuFeNi光纤激光焊接头中，熔合区出现哪些晶界和位错变化可作为解释局部硬化的线索？
+Q294,B,Mechanism Explanation,就Yang等（2025）研究的(FeCoNi)96Al4与Q235异种焊接头而言，焊缝平均显微硬度约为母材两倍，研究以哪些组织差异解释这一现象？
+Q295,B,Mechanism Explanation,Huber等（2021）研究了激光粉末床熔融W20Mo20Ta20Nb20V20样品。哪些现象支持混合粉末在成形过程中实现了原位合金化？
+Q296,B,Mechanism Explanation,Zhang等（2019）研究了选区激光熔化NbMoTaW合金。为什么单一BCC结构不代表各元素都按配粉比例保留？
+Q297,B,Mechanism Explanation,根据Wang等（2020）对选区激光熔化CoCrFeMnNi试样的研究，如何结合胞状枝晶和元素分布解释两个截面的腐蚀差异？
+Q298,B,Mechanism Explanation,在Gwalani等（2019）研究的层状Al0.7CoCrFeNi合金中，为何共格L1₂析出物提高屈服强度却没有在准静态下明显促进孪生？
+Q299,B,Mechanism Explanation,就Manzoni等（2018）研究的Al10Co25Cr8Fe15Ni36Ti6合金而言，如何从枝晶偏析和热处理前后相数变化理解最终的γ与γ′组织？
+Q300,B,Mechanism Explanation,Haas等（2019）研究了Al10Co25Cr8Fe15Ni36Ti6基合金。选择Hf和Mo的依据是什么？怎样评价它们对颗粒强化组织和性能的实际影响？
+Q301,B,Mechanism Explanation,Jiang等（2020）研究了AlCrTaTiZr复合阻挡膜。非晶层与层间失配分别如何阻碍Cu向Si衬底扩散？
+Q302,B,Mechanism Explanation,根据Chen等（2023）对AlCrTiZrMo薄膜的研究，退火后抗氧化和耐摩擦腐蚀分别受什么因素影响？
+Q303,B,Mechanism Explanation,在Mehmood等（2022）研究的热喷涂高熵合金涂层中，怎样区分退火促进合金化的组织证据与防护性能证据？
+Q304,B,Mechanism Explanation,就Pope等（2025）研究的吸铸AlCoCrFeNi2.1合金而言，哪些证据支持起始有序相有助于降低压力诱导转变的门槛？
+Q305,B,Mechanism Explanation,Dong等（2021）研究了CoCrFeMo0.85Ni合金。为何不能把加热曲线中800 °C和1212 °C的两个转变直接当作熔化区间？
+Q306,B,Mechanism Explanation,Ziewiec等（2025）研究了Fe22Ni16Co19Mn12Cr16P15合金。请用铸锭与熔纺薄带的对比解释冷却控制对玻璃形成的作用。
+Q307,B,Mechanism Explanation,根据Reverte等（2021）对FeCoNiCrAl1.8Cu0.5粉末合金的研究，为什么不同制粉方法所得物相接近，仍不能保证烧结后相稳定？
+Q308,B,Mechanism Explanation,在Semikolenov等（2021）研究的FeCoCrNiMo0.5Al1.3粉末及激光成形件中，为什么微等离子喷涂层中出现少量FCC相，而激光成形件仍与粉末相似？
+Q309,B,Mechanism Explanation,就Chen等（2023）研究的Ni35Co35基多元粉末合金而言，如何从过程控制剂和烧结温度区分球磨合金化与后续单相化？
+Q310,B,Mechanism Explanation,Cai等（2021）研究了CoCrNi基TiC复合材料。TiC经历怎样的组织演化，如何增强承载能力？
+Q311,B,Mechanism Explanation,Zhang等（2023）研究了FeCoCrNi基WC复合材料。为什么最高硬度样品未必适合要求大压缩变形的部件？
+Q312,B,Mechanism Explanation,根据Huang等（2023）对CrMnFeCoNi基ZrC涂层的研究，如何判断硬度上升与第二相有关，而非基体主晶体结构改变？
+Q313,B,Mechanism Explanation,在Campari等（2022）研究的选区激光熔化CrNiFeCoMn合金中，为什么不能把900–1300 K的析出趋势简单外推至更高时效温度？
+Q314,B,Mechanism Explanation,就Burgio等（2025）研究的CoCrFeNiCu基激光粉末床试样而言，为什么优化条件下的拉伸强度尚不能证明加工稳定？
+Q315,B,Mechanism Explanation,McClelland等（2024）研究了摩擦搅拌增材沉积Al0.35CoCrFeNi合金。哪些显微组织证据可用于解释沉积强化？为何不能把全部增量分配给同一机制？
+Q316,B,Mechanism Explanation,Alla等（2025）研究了铸态WTaTiVZr合金。为什么枝晶与枝晶间成分不同仍可呈现相同的结构类型？
+Q317,B,Mechanism Explanation,根据Xu等（2023）对WVTaTiCr涂层的研究，随Cr含量增加，哪些组织变化可能与涂层硬度增加有关？
+Q318,B,Mechanism Explanation,在Razumov等（2021）研究的CrMoNbWV烧结合金中，为什么升高烧结温度到1400 °C后不能只用晶粒尺寸解释组织变化？
+Q319,B,Mechanism Explanation,就Treutler等（2021）研究的含V的Cr-Co-Fe-Mo-Ni系合金而言，哪些组织和缺陷证据表明重熔对原设计的破坏较小？
+Q320,B,Mechanism Explanation,Feng等（2022）研究了AlCrFeNiV合金。两种BCC结构在成分上有何区别？作者如何解释高硬度？
+Q321,B,Mechanism Explanation,Tokarewicz等（2024）研究了Al0.7CoCrFeNiV0.5合金。添加V后，哪些相结构与磨痕变化支持耐磨行为发生改变？
+Q322,B,Mechanism Explanation,根据Gao等（2025）对激光粉末床熔融Al19Co20Fe20Ni41合金的研究，研究怎样从相比例设计和纳米层片内部的变形来解释强塑性匹配？
+Q323,B,Mechanism Explanation,在Sun等（2024）研究的双相FeMnCoCr合金中，异质组织产生的强度与延性增益分别来自哪些过程？
+Q324,B,Mechanism Explanation,就Yi等（2021）研究的热压缩TRIP高熵合金而言，哪种再结晶机制有助于细化晶粒？温度和应变速率如何影响其作用？
+Q325,B,Mechanism Explanation,Le等（2025）研究了FeCoNiAl0.75Nb0.25合金。为什么最大硬度条件未必对应最好的磁性能？
+Q326,B,Mechanism Explanation,Jiang等（2024）研究了高熵合金磁粉芯。怎样从两类外部扰动区分频率稳定性与偏置场稳定性？
+Q327,B,Mechanism Explanation,根据Vorobiov等（2026）对FeNiMnSiGe纳米带的研究，弹性拉伸和退火调节磁响应的作用途径分别是什么？
+Q328,B,Mechanism Explanation,在Yan等（2023）研究的铸态Al0.5NbTiVZr0.5合金中，为何Zr含量对组织影响突出？研究如何关联金属间化合物比例与压缩表现？
+Q329,B,Mechanism Explanation,就Shi等（2020）研究的增强重力凝固Al0.9CoCrFeNi合金而言，增强重力如何通过传质改变凝固组织？
+Q330,B,Mechanism Explanation,Shao等（2023）研究了熔纺MnCrFeCoNi薄带。为何解释薄带的拉伸性能时不能只考虑晶粒细化？
+Q331,C,Cross-literature Synthesis,比较Jo等（2017）研究的VCrMnFeCoNi合金和Song等（2026）研究的Al11Cr14Fe50Ni25合金，两种材料怎样利用部分再结晶组织维持低温延性？
+Q332,C,Cross-literature Synthesis,Song等（2026）研究的Al11Cr14Fe50Ni25合金和Liu等（2020）研究的NiCrFeCoMn冲击试样中的力学响应能否统一归结为低温强化？请比较各自改变的试验条件与观测结果。
+Q333,C,Cross-literature Synthesis,对比Nguyen等（2020）研究的高压扭转Al9(CoCrFeMnNi)91合金与Zhang等（2023）研究的单晶CoCrFeNi纳米柱，位错活动分别如何帮助获得大延伸率？
+Q334,C,Cross-literature Synthesis,Zhang等（2023）研究的单晶CoCrFeNi纳米柱与Sunkari等（2020）研究的CoCrFeNi2.1Nb0.2合金中的组织不均匀性各处于何种尺度，又如何影响塑性？
+Q335,C,Cross-literature Synthesis,对比Wang等（2025）研究的多机制强化共晶高熵合金与Wang等（2021）研究的搅拌摩擦合金化试样，相变与孪生的共同激活分别通过怎样的成分调控实现？
+Q336,C,Cross-literature Synthesis,从Wang等（2021）研究的搅拌摩擦合金化试样和Yi等（2022）研究的富Co的TRIP高熵合金的结果看，析出物在改善强塑性方面是否总起相同作用？
+Q337,C,Cross-literature Synthesis,结合Lee等（2023）研究的选区激光熔化高熵合金与Larianovsky等（2017）研究的Ta20Nb20Hf20Zr20Ti20合金，为什么评价高温抗断裂能力时需要区分晶界设计和载荷方式？
+Q338,C,Cross-literature Synthesis,Larianovsky等（2017）研究的Ta20Nb20Hf20Zr20Ti20合金与Cao等（2018）研究的等原子比CoCrFeNiMn合金分别提供了什么蠕变证据，能否据此认定二者具有相同的控速机制？
+Q339,C,Cross-literature Synthesis,比较Bhattacharjee等（2018）研究的低温轧制后退火的AlCoCrFeNi2.1与Hui等（2026）研究的激光熔融沉积AlCoCrFeNi2.1试样，两种加工路线各自控制了什么组织特征？能否仅用平均晶粒尺寸解释两者的性能？
+Q340,C,Cross-literature Synthesis,Hui等（2026）研究的激光熔融沉积AlCoCrFeNi2.1试样与Li等（2024）研究的ZrxAlCoCrFeNi2.1合金分别改变工艺参数和成分，它们对组织的调控有何区别？
+Q341,C,Cross-literature Synthesis,结合Wang等（2022）研究的冷轧Al0.3CoCrFeNi合金和Zhang等（2019）研究的部分再结晶CoCrFeNiTi0.2合金，如何区分退火后晶界析出相关的组织变化和时效析出动力学证据？
+Q342,C,Cross-literature Synthesis,Zhang等（2019）研究的部分再结晶CoCrFeNiTi0.2合金和Kenedy等（2022）研究的Ni36Co18Cr20Fe19Al7合金都涉及L1₂析出，为什么只用平均粒径不足以比较两者的组织演化？
+Q343,C,Cross-literature Synthesis,能否用Dujana等（2024）研究的HfNbTaTiZr分子动力学模型的拉伸强度直接预测Málek等（2019）研究的HfNbTaTiZr粉末冶金试样的硬度？请比较各自的控制变量。
+Q344,C,Cross-literature Synthesis,比较Málek等（2019）研究的HfNbTaTiZr粉末冶金试样与Bai等（2024）研究的HfMoTaTiZrCr0.5合金，两项研究分别用什么组织调控途径改善性能？
+Q345,C,Cross-literature Synthesis,比较Li等（2023）研究的含钨难熔高熵合金与Zhou等（2026）研究的NbTaTi基难熔合金，位错传递和位错类型转换分别如何帮助兼顾强度与延性？
+Q346,C,Cross-literature Synthesis,Zhou等（2026）研究的NbTaTi基难熔合金与Long等（2018）研究的烧结NbMoTaWVTi合金中的高强度分别伴随哪些缺陷或第二相特征？能否直接比较两种延性指标？
+Q347,C,Cross-literature Synthesis,对照Yurchenko等（2018）研究的AlNbTiVZr0.25合金和Lo等（2019）研究的含CrTaO4氧化层的难熔合金，温度较高是否必然对应更快的氧化失稳？
+Q348,C,Cross-literature Synthesis,Lo等（2019）研究的含CrTaO4氧化层的难熔合金和Hu等（2023）研究的VZrHfNbTa复合材料中起保护作用的表层分别如何形成？为何不能直接按增重给抗氧化性能排序？
+Q349,C,Cross-literature Synthesis,结合Garg等（2022）研究的超细晶AlCoCrFeNi合金与Arshad等（2024）研究的AlCrCoFeNi氧化试样，晶界与环境分别如何改变含铝氧化层的形成位置或结构？
+Q350,C,Cross-literature Synthesis,比较Arshad等（2024）研究的AlCrCoFeNi氧化试样与Semikolenov等（2024）研究的FeNiCoCrMo0.5Al1.3喷涂粉末，选择性氧化和贫Al之间有何共同联系？哪项研究揭示了相变次序？
+Q351,C,Cross-literature Synthesis,对比Zhang等（2022）研究的掺氧CoCrFeNi基薄膜和Kitagawa等（2024）研究的铸态FeCoNiTi合金，为什么解释两者的磁响应要区分空间分布和具体物相？
+Q352,C,Cross-literature Synthesis,Kitagawa等（2024）研究的铸态FeCoNiTi合金和Zhang等（2026）研究的Fe24.94Co24.94Ni24.94Al24.94Si0.24合金能否共同支持“矫顽力变化一定源自出现新晶体相”的判断？
+Q353,C,Cross-literature Synthesis,结合Koželj等（2023）研究的Al28Co20Cr11Fe15Ni26单晶和Sarkar等（2026）研究的Al0.3Ti0.2CoFeNi合金，为什么仅报告饱和磁化强度不足以判断材料适用性？
+Q354,C,Cross-literature Synthesis,Sarkar等（2026）研究的Al0.3Ti0.2CoFeNi合金和Ma等（2024）研究的Fe34Co29Ni29Al3Ta3Si2纤维如何体现提高力学性能与降低矫顽力之间的矛盾及缓解方法？
+Q355,C,Cross-literature Synthesis,Li等（2024）研究的CoCrFeNiMoCu0.1合金和Yin等（2020）研究的AlCoCrxCuFe激光熔覆层的空蚀形貌如何体现不同组织区域的损伤顺序？
+Q356,C,Cross-literature Synthesis,综合Yin等（2020）研究的AlCoCrxCuFe激光熔覆层与Thorhallsson等（2021）研究的地热涂层试验，为什么比较防护涂层时需要同时控制成分和制造质量？
+Q357,C,Cross-literature Synthesis,Luo等（2026）研究的CoCrFeNi系涂层与Liu等（2022）研究的含Ti的CoCrFeMnNi激光熔覆层中，环境和合金化如何分别改变磨损评价？能否直接比较磨损量？
+Q358,C,Cross-literature Synthesis,对照Liu等（2022）研究的含Ti的CoCrFeMnNi激光熔覆层与Wu等（2021）研究的AlCoCrFeNiWx涂层，降低摩擦系数是否可作为耐磨性改善的唯一判据？
+Q359,C,Cross-literature Synthesis,比较Chen等（2022）研究的CoCrFeNiMnTix合金和Li等（2023）研究的真空热压CoCrFeNiTix合金，增加Ti是否一定形成富Ti的BCC相？这对解释硬化有何限制？
+Q360,C,Cross-literature Synthesis,Li等（2023）研究的真空热压CoCrFeNiTix合金和Xu等（2020）研究的定向凝固CoCrCuFeNiTi0.8合金分别改变了什么因素？为什么两项结果不能共同确定最佳Ti含量？
+Q361,C,Cross-literature Synthesis,比较Li等（2022）研究的FeCoCrNiMo0.2涂层和Wang等（2019）研究的(CoCrFeNi)95Nb5涂层，哪些元素参与了保护膜形成，能否认为形成保护膜后一定不会点蚀？
+Q362,C,Cross-literature Synthesis,Wang等（2019）研究的(CoCrFeNi)95Nb5涂层与Geambazu等（2021）研究的CoCrFeNiMo0.85电火花沉积层的证据分别能够评价哪种界面失效？为什么需要不同试验？
+Q363,C,Cross-literature Synthesis,Shittu等（2026）研究的AlCoCrFeNi2.1与双相钢对照试验和Wang等（2022）研究的CoCrFeNiMn喷涂层分别报告了一个磨损最低的温度，为什么不能合并为同一个温度效应？
+Q364,C,Cross-literature Synthesis,结合Wang等（2022）研究的CoCrFeNiMn喷涂层与Huang等（2025）研究的(AlTiV)100−xCrx合金，硬度更高能否作为耐磨性更好的通用判断？
+Q365,C,Cross-literature Synthesis,对照Lin等（2019）研究的CoCrFeMnNi红外真空钎焊接头和Li等（2022）研究的CoCrCuFeNi光纤激光焊接头，为什么不能用更高的加工温度或功率作为接头更强的充分条件？
+Q366,C,Cross-literature Synthesis,Li等（2022）研究的CoCrCuFeNi光纤激光焊接头与Yang等（2025）研究的(FeCoNi)96Al4与Q235异种焊接头的局部硬化分别伴随哪些组织特征？能否统一用同一种相变解释？
+Q367,C,Cross-literature Synthesis,综合Huber等（2021）研究的激光粉末床熔融W20Mo20Ta20Nb20V20样品和Zhang等（2019）研究的选区激光熔化NbMoTaW合金，相鉴定能验证什么，又为何还需成分分析？
+Q368,C,Cross-literature Synthesis,比较Zhang等（2019）研究的选区激光熔化NbMoTaW合金和Wang等（2020）研究的选区激光熔化CoCrFeMnNi试样，单相结构是否排除了成分偏差和局部腐蚀差异？
+Q369,C,Cross-literature Synthesis,比较Gwalani等（2019）研究的层状Al0.7CoCrFeNi合金和Manzoni等（2018）研究的Al10Co25Cr8Fe15Ni36Ti6合金，哪些证据可用于区分析出强化与多相组织的贡献？
+Q370,C,Cross-literature Synthesis,Manzoni等（2018）研究的Al10Co25Cr8Fe15Ni36Ti6合金与Haas等（2019）研究的Al10Co25Cr8Fe15Ni36Ti6基合金具有相同的基础配比，两项研究对后续成分优化各提供什么依据？
+Q371,C,Cross-literature Synthesis,比较Jiang等（2020）研究的AlCrTaTiZr复合阻挡膜和Chen等（2023）研究的AlCrTiZrMo薄膜，两种薄膜怎样分别限制Cu迁移和继续氧化？
+Q372,C,Cross-literature Synthesis,对比Chen等（2023）研究的AlCrTiZrMo薄膜与Mehmood等（2022）研究的热喷涂高熵合金涂层，退火改善保护性能的证据为何不能直接换算成同一耐蚀指标？
+Q373,C,Cross-literature Synthesis,Pope等（2025）研究的吸铸AlCoCrFeNi2.1合金与Dong等（2021）研究的CoCrFeMo0.85Ni合金都报告相转变，为什么不能仅凭相名把两者视为同一转变过程？
+Q374,C,Cross-literature Synthesis,结合Dong等（2021）研究的CoCrFeMo0.85Ni合金与Ziewiec等（2025）研究的Fe22Ni16Co19Mn12Cr16P15合金，热分析峰如何借助结构证据避免被误判为熔化？
+Q375,C,Cross-literature Synthesis,Reverte等（2021）研究的FeCoNiCrAl1.8Cu0.5粉末合金与Semikolenov等（2021）研究的FeCoCrNiMo0.5Al1.3粉末及激光成形件均出现σ相，如何比较该相出现前的起始组织与处理路径？
+Q376,C,Cross-literature Synthesis,Semikolenov等（2021）研究的FeCoCrNiMo0.5Al1.3粉末及激光成形件与Chen等（2023）研究的Ni35Co35基多元粉末合金都观察到FCC相，为何不能认为两者已达到相同的单相化程度？
+Q377,C,Cross-literature Synthesis,结合Cai等（2021）研究的CoCrNi基TiC复合材料和Zhang等（2023）研究的FeCoCrNi基WC复合材料，能否根据各自报告的磨损降幅直接比较TiC和WC的增强效率？
+Q378,C,Cross-literature Synthesis,对比Zhang等（2023）研究的FeCoCrNi基WC复合材料和Huang等（2023）研究的CrMnFeCoNi基ZrC涂层，陶瓷颗粒带来的硬化是否必然产生同等程度的耐磨改善？
+Q379,C,Cross-literature Synthesis,比较Campari等（2022）研究的选区激光熔化CrNiFeCoMn合金与Burgio等（2025）研究的CoCrFeNiCu基激光粉末床试样，哪类组织问题适合用分温度退火研究，哪类问题需用原位加载跟踪？
+Q380,C,Cross-literature Synthesis,Burgio等（2025）研究的CoCrFeNiCu基激光粉末床试样与McClelland等（2024）研究的摩擦搅拌增材沉积Al0.35CoCrFeNi合金分别采用熔融成形和固态沉积，能否用各自强度值直接判断工艺优劣？
+Q381,C,Cross-literature Synthesis,比较Alla等（2025）研究的铸态WTaTiVZr合金和Xu等（2023）研究的WVTaTiCr涂层，如何区分BCC内部的元素偏析与第二相析出？
+Q382,C,Cross-literature Synthesis,从Xu等（2023）研究的WVTaTiCr涂层与Razumov等（2021）研究的CrMoNbWV烧结合金看，成分和热历史对Laves相的影响有何不同？
+Q383,C,Cross-literature Synthesis,比较Treutler等（2021）研究的含V的Cr-Co-Fe-Mo-Ni系合金与Feng等（2022）研究的AlCrFeNiV合金，两种含V材料的强化解释能否都归结为碳化钒？
+Q384,C,Cross-literature Synthesis,结合Feng等（2022）研究的AlCrFeNiV合金和Tokarewicz等（2024）研究的Al0.7CoCrFeNiV0.5合金，为何含V材料都呈BCC结构，仍不能认为其强化组织相同？
+Q385,C,Cross-literature Synthesis,比较Gao等（2025）研究的激光粉末床熔融Al19Co20Fe20Ni41合金和Sun等（2024）研究的双相FeMnCoCr合金，两种双相材料分别利用何种组织和变形机制兼顾强塑性？
+Q386,C,Cross-literature Synthesis,Sun等（2024）研究的双相FeMnCoCr合金和Yi等（2021）研究的热压缩TRIP高熵合金都涉及再结晶，其发生时机和组织调控目的有何不同？
+Q387,C,Cross-literature Synthesis,对照Le等（2025）研究的FeCoNiAl0.75Nb0.25合金和Jiang等（2024）研究的高熵合金磁粉芯，为什么不能仅凭相似的热处理温度确定最佳软磁工艺？
+Q388,C,Cross-literature Synthesis,Jiang等（2024）研究的高熵合金磁粉芯与Vorobiov等（2026）研究的FeNiMnSiGe纳米带分别以磁导率和磁熵变表征性能，为什么不能用一个指标替代另一个？
+Q389,C,Cross-literature Synthesis,Yan等（2023）研究的铸态Al0.5NbTiVZr0.5合金与Shi等（2020）研究的增强重力凝固Al0.9CoCrFeNi合金都用面积分数解释压缩行为，为什么不能把两种相的有利变化方向混为一谈？
+Q390,C,Cross-literature Synthesis,比较Shi等（2020）研究的增强重力凝固Al0.9CoCrFeNi合金和Shao等（2023）研究的熔纺MnCrFeCoNi薄带，两种工艺分别通过何种途径改变凝固组织？为何不可用最终强度直接排名？
+Q391,D,Insufficient Information,一批近等原子比CrMnFeCoNi板经冷轧和退火后，液氮温区拉伸的屈服强度是多少MPa？
+Q392,D,Insufficient Information,某五元合金冲击曲线上出现了锯齿，造成这些锯齿的微观过程是什么？
+Q393,D,Insufficient Information,已知一件多相高熵合金经过高压扭转，现要超塑成形，最高可用的应变速率是多少？
+Q394,D,Insufficient Information,同一成分的含Laves相合金板冷轧后退火，最终再结晶体积分数为多少？
+Q395,D,Insufficient Information,一款新共晶合金的抗拉强度为1500 MPa，换算成比抗拉强度是多少MPa·cm³·g⁻¹？
+Q396,D,Insufficient Information,某富Co高熵合金退火后屈服强度提高了80 MPa，其中晶粒细化贡献了多少MPa？
+Q397,D,Insufficient Information,选区激光熔化试样固溶后缓冷，650 °C蠕变断裂寿命为多少小时？
+Q398,D,Insufficient Information,某合金在550 °C的稳态蠕变速率为10⁻⁷ s⁻¹，求其应力指数。
+Q399,D,Insufficient Information,一张共晶合金显微照片中可见粗大B2相，求整块板材中未再结晶B2相的体积分数。
+Q400,D,Insufficient Information,一批含Zr的AlCoCrFeNi2.1铸件在盐水中服役，点蚀电位为多少mV？
+Q401,D,Insufficient Information,某冷轧高熵合金退火后晶界出现B2相，求再结晶晶粒平均尺寸。
+Q402,D,Insufficient Information,某多元合金在873 K保温后出现层片，两相的原子百分比各是多少？
+Q403,D,Insufficient Information,有一条难熔高熵合金的模拟应力应变曲线，峰值应力3 GPa，求可制备样品的室温屈服强度。
+Q404,D,Insufficient Information,两块硬度相同的难熔合金均含Laves相，请确定哪一块的断裂应变更高。
+Q405,D,Insufficient Information,某含钨合金析出相平均直径为12 nm，其与基体的界面属于哪类共格关系？
+Q406,D,Insufficient Information,某难熔合金球磨后烧结出现FCC衍射峰，请确定是何种氧化物并求其含量。
+Q407,D,Insufficient Information,难熔合金试样氧化后质量增加12 mg，求单位面积增重。
+Q408,D,Insufficient Information,覆铪试样在空气中加热5 h后表面变白，请确定内部氧化层的最大深度。
+Q409,D,Insufficient Information,超细晶AlCoCrFeNi试样在950 °C氧化100 h，已知晶粒直径0.8 μm，求增重相对粗晶样品降低的百分比。
+Q410,D,Insufficient Information,热喷涂层的氧化铝含量提高了一倍，预测显微硬度将增加多少HV。
+Q411,D,Insufficient Information,某软磁薄膜在直流条件下测得电阻率为200 μΩ·cm，求其在交流磁场中的单位体积涡流损耗。
+Q412,D,Insufficient Information,退火后样品的矫顽力提高了10%，请据此计算位错密度。
+Q413,D,Insufficient Information,磁性合金在低温出现磁化率峰，判断它属于哪一种自旋冻结机制。
+Q414,D,Insufficient Information,某软磁合金纤维的抗拉强度为700 MPa，弯折一万次后矫顽力还剩初值的百分之几？
+Q415,D,Insufficient Information,试样在盐水空蚀试验中共失重20 mg，求腐蚀和空蚀协同造成的净失重量。
+Q416,D,Insufficient Information,两种地热涂层中一种服役三个月后剥落，请根据这一现象判断是制造开裂还是介质腐蚀先发生。
+Q417,D,Insufficient Information,某涂层在盐水中浸泡后摩擦系数为0.31，计算其比磨损率。
+Q418,D,Insufficient Information,热作模具涂层中测出5 at% W，求高温磨损后富W相的体积分数。
+Q419,D,Insufficient Information,某含Ti高熵合金的硬度达到600 HV，求其单轴抗拉强度。
+Q420,D,Insufficient Information,定向凝固设备以300 μm/s抽拉，求凝固前沿冷却速率。
+Q421,D,Insufficient Information,一块钝化涂层的开路电位为−0.05 V，求它的点蚀电位。
+Q422,D,Insufficient Information,电火花沉积层经6 h盐水浸泡后肉眼未见裂纹，求其拉脱强度。
+Q423,D,Insufficient Information,一件合金零件在50 °C去离子水中的磨损率已知，请预测同温度循环工业水中磨损率的增幅。
+Q424,D,Insufficient Information,某合金在两种介质中的磨痕体积相同，请确定两组中各有多少体积由疲劳磨损造成。
+Q425,D,Insufficient Information,一批钎焊接头的平均剪切强度低于设计值，确定破坏发生在钎缝还是母材晶界。
+Q426,D,Insufficient Information,异种焊接接头的熔合区硬度为母材两倍，求整件接头的抗拉强度。
+Q427,D,Insufficient Information,一件激光粉末床试样仅检测到BCC相，求未熔合孔隙体积分数。
+Q428,D,Insufficient Information,某增材制造样品的XOY面抗拉强度已测得，给出沿构建方向的断后延伸率。
+Q429,D,Insufficient Information,某共晶高熵合金在准静态下流动应力为1.4 GPa，求其应变速率敏感指数。
+Q430,D,Insufficient Information,在一个新基体中添加少量Hf和Mo后，求900 °C下屈服强度的增量。
+Q431,D,Insufficient Information,某扩散阻挡膜退火后未检出铜硅化物，求铜的扩散系数。
+Q432,D,Insufficient Information,某涂层在室温盐水中的腐蚀速率是1 mpy，求其在高温流动盐水中的穿透寿命。
+Q433,D,Insufficient Information,某双相共晶合金卸压后只检出FCC相，请求加压过程中相变开始的压力。
+Q434,D,Insufficient Information,某含磷合金熔纺薄带的衍射谱只有宽峰，请计算其临界玻璃形成冷却速率。
+Q435,D,Insufficient Information,某粉末烧结后发现σ相，请仅根据这一结果确定该相是在制粉阶段还是在烧结时形成的。
+Q436,D,Insufficient Information,烧结件相对密度为99%，求其硬度和压缩屈服强度。
+Q437,D,Insufficient Information,某复合材料中观察到针状TiC，求第二相强化对屈服强度的贡献。
+Q438,D,Insufficient Information,某合金涂层加入4 wt%陶瓷颗粒，估算在海水中的年减薄量。
+Q439,D,Insufficient Information,增材制造试样在1000 K保温后检测到富Cr颗粒，判断它们是氮化物还是σ相。
+Q440,D,Insufficient Information,一件摩擦搅拌沉积件强度比铸件高300 MPa，其中层间颗粒强化占百分之几？
+Q441,D,Insufficient Information,一块铸态难熔合金的枝晶间区域富Zr，判定该区域的晶体结构。
+Q442,D,Insufficient Information,两种难熔合金密度已知，哪一种在500 °C时的比屈服强度更高？
+Q443,D,Insufficient Information,某含V堆焊层重熔后硬度增加15 HV，请证明新增硬度全部由碳化钒造成。
+Q444,D,Insufficient Information,某Al-Co-Cr-Fe-Ni合金加V后硬度提高三成，给出润滑磨损量下降的百分比。
+Q445,D,Insufficient Information,某纳米层片双相合金拉伸后可见纳米孔洞，判断这些孔洞是在成形时还是在拉伸时产生的。
+Q446,D,Insufficient Information,某TRIP合金在1200 K热压缩，求其Zener–Hollomon参数。
+Q447,D,Insufficient Information,某铁磁高熵合金退火后出现针状相，求其室温饱和磁化强度。
+Q448,D,Insufficient Information,一条磁性纳米带退火后饱和磁化增大，求140 K附近的峰值磁熵变。
+Q449,D,Insufficient Information,某含Zr合金的一个视场内Laves相面积分数为1%，整块铸件的压缩强度是多少？
+Q450,D,Insufficient Information,两批熔纺薄带使用相同辊速，求两批试样实际冷却速率之比。
