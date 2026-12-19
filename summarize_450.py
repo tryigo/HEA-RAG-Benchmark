@@ -41,7 +41,7 @@ def index(name, keys, columns=("Question_ID",)):
 
 
 def measure(row):
-    """Use integer counts for the analysis, checking the six-decimal exports."""
+    """Recalculate scores from counts, allowing for rounding to six decimals."""
     counts = {k: int(v) for k, v in row.items() if k.startswith("N_")}
     n, correct = counts["N_generated"], counts["N_correct"]
     ref, covered = counts["N_reference"], counts["N_covered"]
@@ -107,8 +107,9 @@ def main():
     task = {q: questions[q]["Type"] for q in ids}
     if Counter(task.values()) != dict(A=135, B=135, C=90, D=90):
         raise ValueError("Unexpected task counts")
-    if Counter(g["Block"] for g in groups.values()) != dict(Original=100, Extension=50, Expansion=300):
-        raise ValueError("Unexpected configuration counts")
+    config = {q: groups[q]["Retrieval_config"] for q in ids}
+    if Counter(config.values()) != dict(R1=100, R2=50, R3=300):
+        raise ValueError("Unexpected retrieval configuration counts")
 
     topics, matched = defaultdict(list), defaultdict(list)
     delta = {}
@@ -120,6 +121,8 @@ def main():
             raise ValueError(f"Unmatched pair for {q}")
         delta[q] = rag["F1"] - closed["F1"]
         topic = groups[q]["Topic_group"]
+        if bool(topic) != (config[q] == "R3"):
+            raise ValueError(f"Unexpected topic assignment for {q}")
         if topic:
             topics[topic].append(q)
         row = retrieval[q]
@@ -131,14 +134,16 @@ def main():
             targets, hits = int(row["Reference_sources"]), int(row["Matched_sources"])
             if not (targets > 0 and 0 <= hits <= min(targets, passages)):
                 raise ValueError(f"Inconsistent source counts for {q}")
-            if groups[q]["Targets_returned"] not in ("", str(hits)):
-                raise ValueError(f"Source counts disagree for {q}")
+            if config[q] == "R3" and targets != 2:
+                raise ValueError(f"Expected two reference publications for {q}")
             matched["All" if hits == targets else "Some" if hits else "None"].append(q)
             matched["Overall"].append(q)
         elif row["Reference_sources"] or row["Matched_sources"]:
             raise ValueError(f"Unexpected source counts for {q}")
-    if len(topics) != 30 or any(Counter(task[q] for q in qs) != dict(A=3, B=3, C=2, D=2)
-                                for qs in topics.values()):
+    if set(topics) != {f"G{i:02d}" for i in range(1, 31)} or any(
+        Counter(task[q] for q in qs) != dict(A=3, B=3, C=2, D=2)
+        for qs in topics.values()
+    ):
         raise ValueError("Unexpected topic structure")
 
     metrics, pairs, coverage = [], [], []
@@ -160,10 +165,10 @@ def main():
         coverage.append(row)
 
     def strata(qs):
-        blocks = defaultdict(list)
+        by_stratum = defaultdict(list)
         for q in qs:
-            blocks[groups[q]["Block"], task[q]].append(delta[q])
-        return list(blocks.values())
+            by_stratum[config[q], task[q]].append(delta[q])
+        return list(by_stratum.values())
 
     other = [q for q in ids if not groups[q]["Topic_group"]]
     totals = [sum(delta[q] for q in qs) for qs in topics.values()]

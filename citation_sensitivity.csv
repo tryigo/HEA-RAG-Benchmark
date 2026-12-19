@@ -1,7 +1,0 @@
-﻿Block,Mode,Total,Automatic,All_linked_claims_supported,Ratio
-Original,closed_book,100,22,14,0.14
-Original,rag,338,316,310,0.9171597633136095
-Extension,closed_book,50,31,10,0.2
-Extension,rag,188,180,178,0.9468085106382979
-Expansion,closed_book,269,178,53,0.1970260223048327
-Expansion,rag,634,611,606,0.9558359621451105
